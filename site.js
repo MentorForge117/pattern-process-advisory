@@ -18,7 +18,7 @@ const f=$('#talk');
 if(f){
  const v=k=>f.elements[k].value.trim(),said=$('.said',f);
  const body=()=>["Name: "+v("who"),...(v("plant")?["Company: "+v("plant")]:[]),...(v("city")?["City: "+v("city")]:[]),"",v("msg")].join("\r\n");
- f.addEventListener('submit',e=>{e.preventDefault();location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('15-minute talk')+'&body='+encodeURIComponent(body());said.textContent='Your email app should be open. If it isn\u2019t, use "Copy the message" and email it to '+f.dataset.to+'.'});
- $('[data-copy]',f).addEventListener('click',async()=>{if(!f.reportValidity())return;try{await navigator.clipboard.writeText(body());said.textContent='Copied. Paste it into an email to '+f.dataset.to+'.'}catch{said.textContent='Copying didn\u2019t work here. Please email us at '+f.dataset.to+'.'}});
+ f.addEventListener('submit',e=>{e.preventDefault();location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('15-minute talk')+'&body='+encodeURIComponent(body());said.textContent='Your email app should be open. If it is not open, use "Copy the message" and email it to '+f.dataset.to+'.'});
+ $('[data-copy]',f).addEventListener('click',async()=>{if(!f.reportValidity())return;try{await navigator.clipboard.writeText(body());said.textContent='Copied. Paste it into an email to '+f.dataset.to+'.'}catch{said.textContent='Copying did not work here. Please email us at '+f.dataset.to+'.'}});
 }
 })();
