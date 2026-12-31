@@ -90,3 +90,9 @@ form label{display:block;font-weight:700;margin-top:18px}form input,form textare
 
 /* four short items sit two and two, never three and one */
 .look.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(270px,40%)),1fr))}
+
+.s-ben .look>div{border-top:4px solid #E2632B;padding-top:16px}.s-services{background:#fffdf8}.s-process{background:none}
+.meet{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,5vw,72px);align-items:center}.meet img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-bottom:8px solid #E2632B}.meet p{margin-top:16px;font-size:19px}@media(max-width:760px){.meet{grid-template-columns:1fr}.meet img{max-width:360px}}
+.s-creds{background:#fffdf8}.creds li{padding:16px 0;border-top:1px solid #cfcabf;font:700 20px/1.35 Georgia,serif}
+@media(min-width:1001px) and (max-width:1180px){.logo span{display:none}}
+@media(max-width:1000px){.duo article{padding-inline:0}}
