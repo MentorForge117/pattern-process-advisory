@@ -6,7 +6,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;text-wrap:balance}h1{font-size:
 p{max-width:66ch;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}img,svg{max-width:100%;display:block}
 button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.wrap{max-width:1220px;margin:auto;padding-inline:max(20px,4vw)}
+.wrap{max-width:1220px;margin:auto;padding-inline:clamp(20px,4vw,50px)}
 .sec{padding-block:clamp(44px,6.5vw,92px)}.ph+.sec{padding-top:clamp(28px,4vw,52px)}
 .sh{margin-bottom:clamp(22px,3vw,40px)}.sh p{margin-top:12px;font-size:19px}
 .lead{font-size:clamp(18px,2vw,22px);line-height:1.5}
@@ -96,3 +96,4 @@ form label{display:block;font-weight:700;margin-top:18px}form input,form textare
 .s-creds{background:#fffdf8}.creds li{padding:16px 0;border-top:1px solid #cfcabf;font:700 20px/1.35 Georgia,serif}
 @media(min-width:1001px) and (max-width:1180px){.logo span{display:none}}
 @media(max-width:1000px){.duo article{padding-inline:0}}
+@media(min-width:1001px){.top nav a,.logo span{white-space:nowrap}}
